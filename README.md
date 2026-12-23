@@ -25,6 +25,7 @@
       <img src="https://img.shields.io/badge/-Java-3776AB?style=flat&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/-VS%20Code-3776AB?style=flat" />
       <img src="https://img.shields.io/badge/-Codex-3776AB?style=flat" />
+      <img src="https://img.shields.io/badge/-Antigravity-3776AB?style=flat" />
     </td>
   </tr>
   <tr>
